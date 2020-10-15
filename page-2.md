@@ -1,1 +1,1 @@
-(foo)[./Home]
+(foo)[./Home.md]
