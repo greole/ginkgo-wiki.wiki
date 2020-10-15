@@ -1,1 +1,1 @@
-foo [foo](./bar) [bar](./Home#header-1)
+foo [foo](./bar) [bar](./Home#header-1) [baz](./Home#gkomatrixcoo)
